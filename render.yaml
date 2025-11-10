@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: fullstack-tool
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    region: oregon
+    healthcheckPath: /api/health
+    branch: main
+    rootDir: .
